@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--I dont know what is this but it came with the "!"Shortcut-->
+    <title>Smart Home DashBoard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<h1 id="header">Smart Home DashBoard</h1>
+
+<div id="container">
+
+  <section id="zone1" class="cards-grid">
+    <h2>Living Room</h2>
+    
+    <div class="card">
+      <div id="Temp">
+        <h3>Temperature 🌡️</h3>
+      </div>
+      
+      <div id="degres">
+        30°C<br>
+        <strong>Warm</strong>
+      </div>
+    </div>
+
+    <div class="card" id="light">
+        <h3>lights are</h3>
+        <br>
+        <button class="btn" onclick="light()" id="light_statues">ON</button>
+    </div>
+  </section>
+
+
+  <section id="zone2" class="cards-grid">
+    <h2>Kitchen</h2>
+
+    <div class="card" id="gas-card">
+      <div>
+        <h3>Gas Control ⛽</h3>
+      </div>
+      <div id="gas-status">Safe (0 ppm)</div>
+    </div>
+
+    <div class="card" id="time">
+      <div>
+        <h3>Time ⏰</h3>
+      </div>
+      <div id="clock">20:20</div>
+    </div>
+  </section>
+
+
+  <section id="zone3" class="cards-grid">
+    <h2>Security Zone</h2>
+
+    <div class="card" id="guests">
+      <div>
+        <h3>Are There Guests? 👥</h3>
+      </div>
+      <div id="guest-status">NO!</div>
+    </div>
+  </section>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!--للأمانه Zone 2 و Zone 3 اتعملوا Ai تجنبا للتكرار اعتذر لو ده خالف القواعد بس Task1 خد مني وقت اكبر من اللازم -->
